@@ -1,0 +1,27 @@
+@import 'tailwindcss';
+
+@theme {
+	--font-sans: 'Inter', system-ui, sans-serif;
+	--font-serif: 'Instrument Serif', Georgia, serif;
+}
+
+@layer base {
+	html {
+		color-scheme: light;
+	}
+
+	body {
+		@apply bg-white font-sans text-sm leading-relaxed text-neutral-900;
+	}
+
+	/* a little letter spacing for all Inter text */
+	* {
+		letter-spacing: 0.02em;
+	}
+
+	/* cursive text: Instrument Serif italic, 4% spacing */
+	.font-serif {
+		font-style: italic;
+		letter-spacing: 0.04em;
+	}
+}

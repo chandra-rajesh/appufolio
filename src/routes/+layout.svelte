@@ -1,11 +1,11 @@
-<script lang="ts">
-	import favicon from '$lib/assets/favicon.svg';
-
+<script>
+	import '../app.css';
+	import PaperPlane from '../lib/PaperPlane.svelte';
 	let { children } = $props();
 </script>
 
-<svelte:head>
-	<link rel="icon" href={favicon} />
-</svelte:head>
+<PaperPlane />
 
-{@render children()}
+<main class="mx-auto max-w-180 px-6 pt-14 pb-24">
+	{@render children()}
+</main>
