@@ -135,11 +135,11 @@ export const jobs = [
 ];
 
 export const achievements = [
-	{ text: 'Selected among best 5 teams for the project - The Ghats at the Multi-species Hackathon Kochi and received scholarship to present the project at the BLR design Center, Banglore.', year: '2026' },
-	{ text: 'Best Innovative Project for Unite at the Starlet Hackathon for women', year: '2025' },
-	{ text: '2nd Prize for AeroNex Airplane Design Contest in association with Techsortium and IEEE YESS, a national Engineering Summit.', year: '2025' },
-	{ text: 'Co-Authored the paper "Design and Experimental Evaluation of a Dual-Screw Amphibious Mobile Robot" and which was presented at the 2026 IEEE 5th International Conference on Signal Processing, Informatics, Communication and Energy Systems (SPICES)', year: '2026' },
-	{ text: 'Was presented with the Exemplary Volunteer Award by the IEEE Robotics and Automation Society Kerala Chapter for Media Team.', year: '2026' }
+	{ text: '• My team was selected among best 5 teams and received scholarship for the project - The Ghats at the Multi-species Hackathon Kochi, got to present the project at the BLR design Center, Banglore.', year: '2026' },
+	{ text: '• Best Innovative Project for Unite at the Starlet Hackathon for women', year: '2025' },
+	{ text: '• 2nd Prize for AeroNx Airplane Design Contest in association with Techsortium and IEEE YESS, a National Engineering Student Summit.', year: '2025' },
+	{ text: '• Co-Authored the paper "Design and Experimental Evaluation of a Dual-Screw Amphibious Mobile Robot" and which was presented at the 2026 IEEE 5th International Conference on Signal Processing, Informatics, Communication and Energy Systems (SPICES)', year: '2026' },
+	{ text: '• I Was presented with the Exemplary Volunteer Award by the IEEE Robotics and Automation Society Kerala Chapter for Media Team.', year: '2026' }
 ];
 
 // src = image path (null = empty frame), caption = text shown on hover
