@@ -8,7 +8,7 @@ export default defineConfig({
 			edge: false,
 			nodeVersion: 'nodejs24.x',
 			split: false,
-			publishs: 'build',
+			publish: 'build',
 		})
 	})]
 });

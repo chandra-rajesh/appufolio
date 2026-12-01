@@ -135,19 +135,19 @@ export const jobs = [
 ];
 
 export const achievements = [
-	{ text: 'Won 1st place at [Hackathon name] for building [what you built].', year: '2026' },
-	{ text: 'Finalist at [Hackathon name] with a team of [number] builders.', year: '2026' },
-	{ text: 'Won Best Hardware Project at [Event name].', year: '2025' },
-	{ text: 'Runner-up at [Competition name] for [project name].', year: '2025' },
-	{ text: 'Selected to present [project name] at [Event name].', year: '2024' }
+	{ text: 'Selected among best 5 teams for the project - The Ghats at the Multi-species Hackathon Kochi and received scholarship to present the project at the BLR design Center, Banglore.', year: '2026' },
+	{ text: 'Best Innovative Project for Unite at the Starlet Hackathon for women', year: '2025' },
+	{ text: '2nd Prize for AeroNex Airplane Design Contest in association with Techsortium and IEEE YESS, a national Engineering Summit.', year: '2025' },
+	{ text: 'Co-Authored the paper "Design and Experimental Evaluation of a Dual-Screw Amphibious Mobile Robot" and which was presented at the 2026 IEEE 5th International Conference on Signal Processing, Informatics, Communication and Energy Systems (SPICES)', year: '2026' },
+	{ text: 'Was presented with the Exemplary Volunteer Award by the IEEE Robotics and Automation Society Kerala Chapter for Media Team.', year: '2026' }
 ];
 
 // src = image path (null = empty frame), caption = text shown on hover
 export const scrapbook = [
-	{ src: '/scrap1.jpg', caption: 'Greyskale team meetup' },
-	{ src: '/scrap2.jpg', caption: 'Building The Ghats' },
-	{ src: '/scrap3.jpg', caption: 'Workshop day' },
-	{ src: '/scrap4.jpg', caption: 'With the NSS students' }
+	{ src: '/scrap1.jpg', caption: 'Presenting The Ghats Project' },
+	{ src: '/scrap2.jpg', caption: 'Organising events from IEEE RAS SBC ASIET' },
+	{ src: '/scrap3.jpg', caption: 'Project RECON' },
+	{ src: '/scrap4.jpg', caption: 'Momento from IEEE RAS KC' }
 ];
 
 export const links = {
