@@ -21,8 +21,8 @@ export const projects = [
 	{
 		name: 'The Ghats',
 		year: '2026',
-		subtitle: 'A game and an introductory website that celebrates Multi-Species',
-		desc: 'Worked in a team of two to create the game and website. Did the game illustration using Krita and made the website using Svelte Kit framework, also tried Godot Engine for the game.',
+		subtitle: 'Co-created The Ghats, a game and website for animal conservation and awareness, producing the illustrations in Krita, building the site with SvelteKit, and prototyping in Godot Engine.',
+		desc: 'I worked in a team of two to create The Ghats, a game and website built to promote animal conservation and awareness. The idea earned a scholarship to present at the Multispecies India Hackathon (2nd edition) in Bangalore. I created the games illustrations in Krita and built the website using the SvelteKit framework. I also experimented with the Godot Engine for the game itself, exploring how the artwork could be brought into a playable build. The project showed me how art, web development, and game tools can be combined to communicate a message about wildlife.',
 		color: pink,
 		image: "ghats.png",
 		links: [
@@ -32,9 +32,9 @@ export const projects = [
 	},
 	{
 		name: 'AmphiBot',
-		year: '2026',
+		year: '2025',
 		subtitle: 'Screw-Proppeled Remote controlled Amphibious Robot',
-		desc: 'Did the electronic Integration as using ESP 32, Motor drivers, Bluetooth modules etc, also helped in the hardware design for the team.',
+		desc: 'I used an ESP32 as the main controller and connected it to the motor drivers that power the rotary screw drive, along with Bluetooth modules for wireless control and communication. I designed the wiring and power distribution, set up the signal connections between the controller, motor drivers, and modules, and tested each subsystem before combining them. Beyond the electronics, I also helped the team with hardware design',
 		color: blue,
 		image: "amphibot.jpeg",
 		links: [
