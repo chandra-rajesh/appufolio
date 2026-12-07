@@ -43,7 +43,6 @@
 		<div class="{p.color} flex min-h-64 flex-col rounded-3xl p-5 text-neutral-900">
 			<h3 class="mb-2.5 text-[15px] font-medium">{p.name}</h3>
 			<p class="text-[13.5px] leading-snug font-light italic">{p.subtitle}</p>
-			<hr class="my-3.5 border-t border-[#d6dc8c]" />
 			<span class="mt-auto self-end pt-3 text-[15px] font-light">{p.year}</span>
 		</div>
 	{/each}
