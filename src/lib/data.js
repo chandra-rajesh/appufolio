@@ -52,59 +52,15 @@ export const projects = [
 		links: [{ label: 'GitHub', href: 'https://github.com/chandra-rajesh/Smartbin_project' }]
 	},
 	{
-		name: 'Gradia KTU',
-		year: '2025',
-		subtitle: 'Add a short one-line subtitle here',
-		desc: 'Describe what you built and what your role was.',
+		name: 'Helmet-Wiper for Useless Projects',
+		year: '2024',
+		subtitle: 'Built Helmet-Wiper, a Raspberry Pi Pico-based helmet visor wiper that automatically detects rain and wipes it away using a rain sensor and servo motor.',
+		desc: 'I built Helmet-Wiper, an automatic visor wiper system for helmets that clears rainwater without the rider having to operate anything manually. The system is controlled by a Raspberry Pi Pico and uses a rain water detection sensor module (YL-83, LM393-based) to sense water on the visor. When rain is detected, the Pico drives a servo motor that sweeps a wiper arm across the visor, and it stops once the visor is dry. I wrote the firmware, wired the circuit, and tuned the sensor threshold and servo sweep angle so the wiper responds reliably without false triggers. The project improves rider safety by keeping visibility clear without taking a hand off the handlebar.',
 		color: pink,
-		image: null,
-		links: [{ label: 'GitHub', href: '#' }]
+		image: "helmet.png",
+		links: [{ label: 'GitHub', href: 'https://github.com/chandra-rajesh/Helmet-Wiper' }]
 	},
-	{
-		name: 'Project 6',
-		year: '2025',
-		subtitle: 'Add a short one-line subtitle here',
-		desc: 'Describe what you built and what your role was.',
-		color: blue,
-		image: null,
-		links: [{ label: 'GitHub', href: '#' }]
-	},
-	{
-		name: 'Project 7',
-		year: '2024',
-		subtitle: 'Add a short one-line subtitle here',
-		desc: 'Describe what you built and what your role was.',
-		color: green,
-		image: null,
-		links: [{ label: 'GitHub', href: '#' }]
-	},
-	{
-		name: 'Project 8',
-		year: '2024',
-		subtitle: 'Add a short one-line subtitle here',
-		desc: 'Describe what you built and what your role was.',
-		color: pink,
-		image: null,
-		links: [{ label: 'GitHub', href: '#' }]
-	},
-	{
-		name: 'Project 9',
-		year: '2024',
-		subtitle: 'Add a short one-line subtitle here',
-		desc: 'Describe what you built and what your role was.',
-		color: blue,
-		image: null,
-		links: [{ label: 'GitHub', href: '#' }]
-	},
-	{
-		name: 'Project 10',
-		year: '2023',
-		subtitle: 'Add a short one-line subtitle here',
-		desc: 'Describe what you built and what your role was.',
-		color: green,
-		image: null,
-		links: [{ label: 'GitHub', href: '#' }]
-	}
+
 ];
 
 export const jobs = [
