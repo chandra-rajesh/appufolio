@@ -12,10 +12,10 @@ export const projects = [
 		subtitle: 'Rotary-screw Explorer for Cross-terrain Observation and Navigation Robot',
 		desc: 'I am part of a 4 member team developing this Robot, My contribution was for the mechanical design of Project RECON, which is currently ongoing. I began with hand sketches to explore concepts and define the overall layout. I then developed detailed dimensioned drawings and built the full 3D model in Autodesk Fusion 360, using parametric sketches, component-based assemblies, and joints to check fit and motion. I applied geometric dimensioning and tolerancing (GD&T) so parts fit and function correctly. I also did the 3D-printed prototypes to test form, fit, and function, refining the design with each iteration. The project is still in progress, with electronic integration and automation using ROS-2 planned next.',
 		color: green,
-		image: null,
+		image: "static/recon.jpeg",
 		links: [
 			{ label: 'GitHub', href: 'https://github.com/ashwinpshinewrk/Amphibious_robot' },
-			{ label: 'Demo', href: '#' }
+			//{ label: 'Demo', href: '#' }
 		]
 	},
 	{
@@ -24,7 +24,7 @@ export const projects = [
 		subtitle: 'A game and an introductory website that celebrates Multi-Species',
 		desc: 'Worked in a team of two to create the game and website. Did the game illustration using Krita and made the website using Svelte Kit framework, also tried Godot Engine for the game.',
 		color: pink,
-		image: null,
+		image: "static/ghats.png",
 		links: [
 			{ label: 'GitHub', href: 'https://github.com/ashwinpshinewrk/ghatt' },
 			{ label: 'Website', href: 'https://theghats.in' }
@@ -36,23 +36,23 @@ export const projects = [
 		subtitle: 'Screw-Proppeled Remote controlled Amphibious Robot',
 		desc: 'Did the electronic Integration as using ESP 32, Motor drivers, Bluetooth modules etc, also helped in the hardware design for the team.',
 		color: blue,
-		image: null,
+		image: "static/amphibot.jpeg",
 		links: [
-			{ label: 'GitHub', href: '#' },
+			//{ label: 'GitHub', href: '#' },
 			{ label: 'Paper', href: 'https://ieeexplore.ieee.org/abstract/document/11789411' }
 		]
 	},
 	{
-		name: 'Project 4',
-		year: '2025',
-		subtitle: 'Add a short one-line subtitle here',
-		desc: 'Describe what you built and what your role was.',
+		name: 'Waste Segregation Robot',
+		year: '2024',
+		subtitle: 'Made a short project to sort dry, wet and metallic waste using ESP-32 and Proximity sensor, Moisture Sensor and IR sensor.',
+		desc: 'I built a compact automated waste segregation system that sorts waste into dry, wet, and metallic categories, controlled by an ESP32 microcontroller. The system uses an FC-51 IR sensor to detect when an item is placed in the bin, an LJ12A3-4-Z/BX inductive proximity sensor to identify metallic waste, and a rain water detection sensor module (YL-83, LM393-based) to detect wet waste. When an item is detected, the ESP32 reads the sensors in order: metal first, then wetness, and anything else is classified as dry.',
 		color: green,
-		image: null,
-		links: [{ label: 'GitHub', href: '#' }]
+		image: "static/smartbin.png",
+		links: [{ label: 'GitHub', href: 'https://github.com/chandra-rajesh/Smartbin_project' }]
 	},
 	{
-		name: 'Project 5',
+		name: 'Gradia KTU',
 		year: '2025',
 		subtitle: 'Add a short one-line subtitle here',
 		desc: 'Describe what you built and what your role was.',
