@@ -10,11 +10,11 @@ export const projects = [
 		name: 'RECON',
 		year: '2026',
 		subtitle: 'Rotary-screw Explorer for Cross-terrain Observation and Navigation Robot',
-		desc: 'I did the sketch, dimensioning CAD design and 3D prototyping',
+		desc: 'I am part of a 4 member team developing this Robot, My contribution was for the mechanical design of Project RECON, which is currently ongoing. I began with hand sketches to explore concepts and define the overall layout. I then developed detailed dimensioned drawings and built the full 3D model in Autodesk Fusion 360, using parametric sketches, component-based assemblies, and joints to check fit and motion. I applied geometric dimensioning and tolerancing (GD&T) so parts fit and function correctly. I also did the 3D-printed prototypes to test form, fit, and function, refining the design with each iteration. The project is still in progress, with electronic integration and automation using ROS-2 planned next.',
 		color: green,
 		image: null,
 		links: [
-			{ label: 'GitHub', href: '#' },
+			{ label: 'GitHub', href: 'https://github.com/ashwinpshinewrk/Amphibious_robot' },
 			{ label: 'Demo', href: '#' }
 		]
 	},
@@ -22,12 +22,12 @@ export const projects = [
 		name: 'The Ghats',
 		year: '2026',
 		subtitle: 'A game and an introductory website that celebrates Multi-Species',
-		desc: 'Did the game illustration using Krita and made the website using Svelte Kit framework, also tried Godot Engine for the game.',
+		desc: 'Worked in a team of two to create the game and website. Did the game illustration using Krita and made the website using Svelte Kit framework, also tried Godot Engine for the game.',
 		color: pink,
 		image: null,
 		links: [
-			{ label: 'GitHub', href: '#' },
-			{ label: 'Demo', href: '#' }
+			{ label: 'GitHub', href: 'https://github.com/ashwinpshinewrk/ghatt' },
+			{ label: 'Website', href: 'https://theghats.in' }
 		]
 	},
 	{
@@ -39,7 +39,7 @@ export const projects = [
 		image: null,
 		links: [
 			{ label: 'GitHub', href: '#' },
-			{ label: 'Demo', href: '#' }
+			{ label: 'Paper', href: 'https://ieeexplore.ieee.org/abstract/document/11789411' }
 		]
 	},
 	{
@@ -139,7 +139,7 @@ export const achievements = [
 	{ text: '• Best Innovative Project for Unite at the Starlet Hackathon for women', year: '2025' },
 	{ text: '• 2nd Prize for AeroNx Airplane Design Contest in association with Techsortium and IEEE YESS, a National Engineering Student Summit.', year: '2025' },
 	{ text: '• Co-Authored the paper "Design and Experimental Evaluation of a Dual-Screw Amphibious Mobile Robot" and which was presented at the 2026 IEEE 5th International Conference on Signal Processing, Informatics, Communication and Energy Systems (SPICES)', year: '2026' },
-	{ text: '• I Was presented with the Exemplary Volunteer Award by the IEEE Robotics and Automation Society Kerala Chapter for Media Team.', year: '2026' }
+	{ text: '• I received the Exemplary Volunteer Award by the IEEE Robotics and Automation Society Kerala Chapter for Media Team.', year: '2026' }
 ];
 
 // src = image path (null = empty frame), caption = text shown on hover
