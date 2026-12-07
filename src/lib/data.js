@@ -21,7 +21,7 @@ export const projects = [
 	{
 		name: 'The Ghats',
 		year: '2026',
-		subtitle: 'Co-created The Ghats, a game and website for animal conservation and awareness, producing the illustrations in Krita, building the site with SvelteKit, and prototyping in Godot Engine.',
+		subtitle: 'The Ghats is a game and website built to promote animal conservation and awareness.',
 		desc: 'I worked in a team of two to create The Ghats, a game and website built to promote animal conservation and awareness. The idea earned a scholarship to present at the Multispecies India Hackathon (2nd edition) in Bangalore. I created the games illustrations in Krita and built the website using the SvelteKit framework. I also experimented with the Godot Engine for the game itself, exploring how the artwork could be brought into a playable build. The project showed me how art, web development, and game tools can be combined to communicate a message about wildlife.',
 		color: pink,
 		image: "ghats.png",
