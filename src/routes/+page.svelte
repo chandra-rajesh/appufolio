@@ -44,7 +44,6 @@
 			<h3 class="mb-2.5 text-[15px] font-medium">{p.name}</h3>
 			<p class="text-[13.5px] leading-snug font-light italic">{p.subtitle}</p>
 			<hr class="my-3.5 border-t border-[#d6dc8c]" />
-			<p class="text-[12.5px] leading-[1.6] font-light text-neutral-700">{p.desc}</p>
 			<span class="mt-auto self-end pt-3 text-[15px] font-light">{p.year}</span>
 		</div>
 	{/each}
